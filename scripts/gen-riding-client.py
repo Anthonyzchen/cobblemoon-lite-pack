@@ -16,11 +16,11 @@ import pathlib
 import zipfile
 
 MASTER_DP = pathlib.Path(
-    "/Users/anthonyzchen/cobblemoon-master/saves/Server World/datapacks/"
+    "/Users/anthonyzchen/Documents/Development/Minecraft/cobblemoon-master/saves/Server World/datapacks/"
     "cobblemon_adastra_datapack/data/cobblemon"
 )
 OUT_ZIP = pathlib.Path(
-    "/Users/anthonyzchen/cobblemoon-pack/datapacks/azc-riding-client.zip"
+    "/Users/anthonyzchen/Documents/Development/Minecraft/cobblemoon-pack/datapacks/azc-riding-client.zip"
 )
 
 # Only these keys drive client-side rendering/seating. Everything else stays server-only.
